@@ -1,1 +1,0 @@
-Bienvenido al proyecto del Bot para la Universidad Privada de Tacna
